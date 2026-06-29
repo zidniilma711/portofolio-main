@@ -1,0 +1,28 @@
+{
+    "name": "Muhammad Zidni Ilma- Electronic Engineering",
+    "description": "Electronic Engineering student at Politeknik Negeri Semarang with a strong interest in Microcontrollers, Robotics, the Internet of Things (IoT), Artificial Intelligence, Computer Vision, and Web Development. Passionate about designing innovative technology solutions and continuously expanding my technical expertise through research, teamwork, and hands-on engineering projects.",
+    "profileImage": "images/WhatsApp Image 2026-06-29 at 23.13.30.jpeg",
+    "email": "zidniilma711@gmail.com",
+    "phone": "+62 895383071401",
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/muhammad-zidni-442b082b3"
+        },
+        {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/mzidni00"
+        },
+        {
+            "platform": "Twitter",
+            "url": "https://x.com/Mz13717531"
+        }
+    ],
+    
+    "skills": [
+        {"name": "Internet of Things", "icon": "fas fa-wifi", "level": 60},
+        {"name": "Hardware Design", "icon": "fas fa-desktop", "level": 70},
+	{"name": "Hardware Programming", "icon": "fas fa-c", "level": 50},
+	{"name": "Project Management", "icon": "fas fa-list-check", "level": 70}
+    ]
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "university": "SMAN 3 SALATIGA",
+        "logo": " images/images (4).jpg",
+        "major": "MIPA",
+        "year": "2020 - 2023",
+        "description": "Completed my high school education with a focus on science and mathematics."
+    },
+    {
+        "university": "Politeknik Negeri Semarang",
+        "logo": " images/polines-logo.png",
+        "major": "Banchelor of Applied Engineering in Electrical Engineering",
+        "year": "2023 - Present",
+        "description": "Currently pursuing a bachelor's degree in Applied Engineering with a focus on electrical engineering, robotics, PLC, and IoT."
+    }
+]

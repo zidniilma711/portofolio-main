@@ -1,0 +1,12 @@
+[
+    {
+        "title": "FPGA-based System for Continuous Vital Signs Monitoring",
+        "year": "2022",
+        "fund": "$50,000 NSF Grant",
+        "partner": "Clean Water Initiative",
+        "role": "Lead Engineer",
+        "description": "Developed a portable, solar-powered water purification system for rural communities. Achieved 99.9% purification efficiency.",
+        "image": "images/project1.png",
+        "link": "https://example.com/solar-water"
+    }
+]
